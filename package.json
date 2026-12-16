@@ -111,7 +111,7 @@
     "package-manager-detector": "1.4.1",
     "remark": "15.0.1",
     "remark-transform-links": "0.2.0",
-    "semver": "7.7.3",
+    "semver": "7.8.6",
     "tinyglobby": "0.2.15",
     "yauzl": "3.2.0",
     "yazl": "3.3.1"
